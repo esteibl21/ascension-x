@@ -1,8 +1,11 @@
-ASCENSION X V2.0 — separate from Saiyan Ascension
-Upload all extracted files to the root of the existing ascension-x GitHub repository, replacing V1 files. Do not upload to saiyan-ascension. GitHub Pages: main branch / root.
+Ascension X V4.1
 
-New: compact artwork-led home dashboard, gold/blue angular frames, original power emblem, training weekday selector and inline logging, nutrition calorie ring and nutrient totals, grocery/pantry tabs, progress tabs, navigation icons, and a transfer dialog. All original V20.2 engines remain in the package.
+INSTALL: extract ZIP, upload all files into the root of ascension-x repository, enable Pages (main / root). Do not upload into saiyan-ascension. Keep existing Ascension X V3 backup; V4 retains the same Ascension X data keys.
 
-Transfer: use Home > Transfer plans. If both apps use the same browser profile and https://esteibl21.github.io origin, copy original data directly. Otherwise export the JSON backup from the original app and import it in the transfer dialog. Transfer replaces Ascension X data only, with previous X records saved to localStorage under ascensionX-before-transfer. Original data is read-only. Photos are stored separately and are not included in this transfer. Export a separate backup before proceeding. Existing V1 data is retained unless you choose to transfer.
+New presentation: actual artwork header crops and decorative border assets from the supplied approved reference, independently built dashboard components, five tabs, direct workout set dialog, consumed meal selection, smart shopping, progress, Theme Studio. Nexus uses alternate header crop, scan card, inline weight buttons and alternate progress arrangement. Both reuse the tested V3 fitness engine and retain existing full tools via the menu; not every advanced function was rewritten into the new UI.
 
-Notes: power level number is the existing earned XP, not a new fictional score. Carbohydrate/fat targets appear only when available; missing values are not fabricated. Camera, physical touch gestures, deployed service worker and real Android device remain unverified. No AI backend is included. Original app unchanged. This is an adaptation of the mockups using existing assets, not a pixel-perfect image replica.
+Transfer: same-origin browser storage or exported JSON backup. Copies source, does not edit it. Back up both apps first. Photo backups must be imported separately. Do not clear browser storage.
+
+Testing: Chromium mobile-size simulation with mocked localStorage and embedded asset loading, all pages 390 px without horizontal overflow, basic exercise completion, consumed meal logging, grocery plan and pantry update, theme save, access to old tools, copy sample original data, no script errors in tested flow. Node syntax validation and asset cache list verified. Actual Android touch, camera, IndexedDB photos, sounds, real deployed service worker, and all advanced operations have not been verified. AI backend excluded. This is a working rebuild, not an exact pixel-for-pixel copy or a completely independent fitness engine.
+
+Navigation update: original illustrated Dragon Ball, dumbbell, senzu bag, capsule and scouter icons restored. Existing data keys unchanged.
